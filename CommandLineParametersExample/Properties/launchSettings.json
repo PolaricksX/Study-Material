@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "CommandLineParametersExample": {
+      "commandName": "Project",
+      "commandLineArgs": "2"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Lab0": {
+      "commandName": "Project",
+      "commandLineArgs": "30 \r\nd:\\test\\input.txt \r\nd:\\test\\sec1.csv"
+    }
+  }
+}
